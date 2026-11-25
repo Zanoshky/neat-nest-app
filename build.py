@@ -91,7 +91,7 @@ def toc(items):
 
 INDEX = f'''    <p class="kicker">User guide</p>
     <h1>Neat Nest</h1>
-    <p class="lead">A text editor for Android that turns into a JSON viewer, formatter and compare tool. Text, Tree and Table views, a JSONPath filter, and a structural compare. Free to open, edit, format and check JSON and text; Pro, one payment, adds Tree, Table, Compare and the editor themes. No ads, works offline. This guide is for Neat Nest 1.2.0.</p>
+    <p class="lead">A text editor for Android that turns into a JSON viewer, formatter and compare tool. Text, Tree and Table views, a JSONPath filter, and a structural compare. Free to open, edit, format and check JSON and text; Pro, one payment, adds Tree, Table, Compare and the editor themes. No ads, works offline. This guide is for Neat Nest 1.14.</p>
     <div class="shots">
       {shot("0-home", "Home: Open a file, tiles for New JSON, New text, Paste and Compare JSON, the open documents, and the bar with Home, Recent and Settings.", "Home", False)}
       {shot("1-text", "The Text view with line numbers and JSON colours, the tool row above and undo and redo below.", "Text view", False)}
@@ -180,17 +180,18 @@ GUIDE = f'''    <p class="kicker">Guide</p>
     <p>Two widgets: Quick actions (Open, New, Paste, Compare) and Recent files. Add them with the keys on Home or in Settings, Widgets, or from your home screen's widget list. Touch and hold the app icon for the same shortcuts.</p>
 
     <h2 id="settings">Settings</h2>
-    <p>Settings is the last item in the bar. It is a short list, and each row opens its own page with Back at the top. Each row says what is set now, like the look in use or the text size.</p>
+    <p>Settings is the last item in the bar. It is a short list, and each row opens its own page with Back at the top. Each row says what is set now, like the look in use or the text size. Widgets and About have pages of their own, and Privacy, Help and About sit at the end.</p>
+    <p><strong>New in 1.14:</strong> Settings is tidier: About and widgets have pages of their own, and Privacy, Help and About sit at the end.</p>
     <dl class="plate">
       <dt>Look</dt><dd>Four tiles: Follow the phone (Light by day, Dark at night), Default Light, Default Dark and Black (true black for OLED). These four are held to 7:1 contrast. Under them, Editor themes: 20 popular editor themes such as Dracula, One Dark Pro, Nord and Solarized, in their own colours, and a sample of the editor.</dd>
       <dt>Text and keys</dt><dd>Text size from 10 to 20 (14 is the default), indent when formatting (2 or 4 spaces), Wrap long lines, Line numbers, JSON colours, Bracket and quote keys over the keyboard, and Plain text files in a reading font, not mono.</dd>
       <dt>Opening files</dt><dd>Which app opens JSON files on this phone right now, and How to open files.</dd>
-      <dt>Widgets</dt><dd>Add the Quick actions or the Recent files widget.</dd>
+      <dt>Widgets</dt><dd>Opens a page with a preview of the Quick actions and the Recent files widgets; tap one to add it.</dd>
       <dt>Privacy</dt><dd>The promises on red ban chips, the one permission Neat Nest has (Google Play billing, for Pro) and why, the permissions it never asks for, what happens to the files you open, and the privacy policy.</dd>
       <dt>Pro</dt><dd>What Pro adds and Restore purchase, see Pro below.</dd>
       <dt>Help and feedback</dt><dd>User guide, Report a bug or ask for a feature, Privacy policy, and the font and icon credits.</dd>
     </dl>
-    <p>Under the list, About at the bottom shows Neat Nest and its version.</p>
+    <p>About is the last row. It opens a page with Neat Nest, its version, what it does with your data and the credits.</p>
     <p>Neat Nest follows Android's own font size up to 200 percent and works with TalkBack.</p>
     {pair(("7-settings", "Settings: the list of pages, Support the developer, and the bar.", "Settings"), ("8-privacy", "Settings, Privacy: the promises on red ban chips and the permissions it never asks for.", "Privacy"))}
 
@@ -243,7 +244,7 @@ REPORT = f'''    <p class="kicker">Report</p>
     </ul>
     <h2>What helps</h2>
     <dl class="plate">
-      <dt>App version</dt><dd>Neat Nest, Settings, the About card at the bottom.</dd>
+      <dt>App version</dt><dd>Neat Nest, Settings, About, the last row.</dd>
       <dt>Phone model and Android version</dt><dd>Android settings, About phone.</dd>
       <dt>Which view</dt><dd>Text, Tree, Table, Compare, the filter, find and replace, a widget or Settings.</dd>
       <dt>Steps</dt><dd>What you did, one step per line.</dd>
@@ -259,7 +260,7 @@ print('built style.css')
 
 bad = 0
 for (file, title), desc, body in zip(PAGES,
-        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.2.0: home and the bar, recent files, opening and saving files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
+        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.14: home and the bar, recent files, opening and saving files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
          'Answers to common questions about Neat Nest.', 'How to report a Neat Nest bug or ask for a feature.'],
         [INDEX, GUIDE, FAQ, REPORT]):
     html = shell(file, title, desc, body)
