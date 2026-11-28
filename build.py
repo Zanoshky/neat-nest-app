@@ -91,7 +91,7 @@ def toc(items):
 
 INDEX = f'''    <p class="kicker">User guide</p>
     <h1>Neat Nest</h1>
-    <p class="lead">A text editor for Android that turns into a JSON viewer, formatter and compare tool. Text, Tree and Table views, a JSONPath filter, and a structural compare. Free to open, edit, format and check JSON and text; Pro, one payment, adds Tree, Table, Compare and the editor themes. No ads, works offline. This guide is for Neat Nest 1.17.</p>
+    <p class="lead">A text editor for Android that turns into a JSON viewer, formatter and compare tool. Text, Tree and Table views, a JSONPath filter, and a structural compare. Free to open, edit, format and check JSON and text; Pro, one payment, adds Tree, Table, Compare and the editor themes. No ads, works offline. This guide is for Neat Nest 1.18.</p>
     <div class="shots">
       {shot("0-home", "Home: Open a file, tiles for New JSON, New text, Paste and Compare JSON, the open documents, and the bar with Home, Recent and Settings.", "Home", False)}
       {shot("1-text", "The Text view with line numbers and JSON colours, the tool row above and undo and redo below.", "Text view", False)}
@@ -181,7 +181,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
 
     <h2 id="settings">Settings</h2>
     <p>Settings is the last item in the bar. It is a short list, and each row opens its own page with Back at the top. Each row says what is set now, like the look in use or the text size. Widgets and About have pages of their own, and Privacy, Help and About sit at the end.</p>
-    <p><strong>New in 1.17:</strong> Opening JSON is stricter about escaped characters, and search filters that join two bracketed conditions with &amp;&amp; or || now work.</p>
+    <p><strong>New in 1.18:</strong> Saving a big file no longer freezes the screen. A pasted query with deeply nested brackets no longer hangs or crashes. A slice with a huge step now works. The app opens faster.</p>
     <p><strong>New in 1.16:</strong> Text sizes are simpler and easier to read.</p>
     <p><strong>New in 1.15:</strong> Smaller titles that are easier to read.</p>
     <p><strong>New in 1.14:</strong> Settings is tidier: About and widgets have pages of their own, and Privacy, Help and About sit at the end.</p>
@@ -263,7 +263,7 @@ print('built style.css')
 
 bad = 0
 for (file, title), desc, body in zip(PAGES,
-        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.17: home and the bar, recent files, opening and saving files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
+        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.18: home and the bar, recent files, opening and saving files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
          'Answers to common questions about Neat Nest.', 'How to report a Neat Nest bug or ask for a feature.'],
         [INDEX, GUIDE, FAQ, REPORT]):
     html = shell(file, title, desc, body)
