@@ -181,6 +181,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
 
     <h2 id="settings">Settings</h2>
     <p>Settings is the last item in the bar. It is a short list, and each row opens its own page with Back at the top. Each row says what is set now, like the look in use or the text size. Widgets and About have pages of their own, and Privacy, Help and About sit at the end.</p>
+    <p><strong>New in 1.26:</strong> Chosen options now show a blue border instead of a tick. Menus mark the chosen row with a border instead of a tick. Restore purchase now says what Google Play answered.</p>
     <p><strong>New in 1.23:</strong> Language names fit their tiles and never break inside a word. Quick actions widget labels shrink to fit instead of being cut.</p>
     <p><strong>New in 1.18:</strong> Saving a big file no longer freezes the screen. A pasted query with deeply nested brackets no longer hangs or crashes. A slice with a huge step now works. The app opens faster.</p>
     <p><strong>New in 1.16:</strong> Text sizes are simpler and easier to read.</p>
@@ -202,7 +203,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
     <h2 id="pro">Pro</h2>
     <p>Neat Nest is free to open, edit, format and check JSON and text. Pro, one payment, adds the Tree view, the Table view with the JSONPath filter, Compare, and the 20 popular editor themes. Google Play shows the price in your currency. If you bought Neat Nest, every one of them is yours, with nothing more to pay.</p>
     <p>Always in Neat Nest without Pro: opening, editing and saving JSON and text, Format, Compact and Sort keys, the line and column of an error, find and replace, everything in the Text view, and the four looks: Follow the phone, Default Light, Default Dark and Black.</p>
-    <p>Without Pro, the Tree and Table tabs carry a small lock, and Compare and the editor themes say Pro. Tapping one opens a sheet from the bottom that says what Pro adds, with Get Pro and Not now. Settings, Pro is the full page: what you get, what stays free, and Restore purchase, which asks Google Play again on a new phone. Pro is one payment through Google Play, yours for good, with no subscription and no account.</p>
+    <p>Without Pro, the Tree and Table tabs carry a small lock, and Compare and the editor themes say Pro. Tapping one opens a sheet from the bottom that says what Pro adds, with Get Pro and Not now. Settings, Pro is the full page: what you get, what stays free, and Restore purchase, which asks Google Play again on a new phone and, since 1.26, says what Google Play answered. Pro is one payment through Google Play, yours for good, with no subscription and no account.</p>
     </article>'''
 
 FAQ = '''    <p class="kicker">Questions</p>
