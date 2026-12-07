@@ -6,13 +6,17 @@ import pathlib, re, sys
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE / 'docs'
 PLAY = 'https://play.google.com/store/apps/details?id=com.zanoshky.neatnest&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dneat-nest-2026-11'
-SITE = 'https://neatnest.zanoski.com'
 REPO = 'https://github.com/Zanoshky/neat-nest-app'
 PAGES = [('index.html', 'Home'), ('guide.html', 'Guide'), ('faq.html', 'Questions'), ('report.html', 'Report a bug')]
+EXTRA = [('changelog.html', "What's new", "Every version of Neat Nest on Google Play, newest first, with its release notes."), ('whitepaper.html', 'White paper', 'How Neat Nest is built and tested.'), ('privacy.html', 'Privacy policy', 'The Neat Nest privacy policy: files you open stay on your phone and nothing is sent anywhere.'), ('terms.html', 'Terms and conditions', 'The terms for using the Neat Nest app.')]
 CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>'
 TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'
 PLAYICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .6.7 1 1.2.7l15.6-9.2c.5-.3.5-1.1 0-1.4L5.2 2.1C4.7 1.8 4 2.2 4 2.8z"/></svg>'
 LOOKS = [('auto', 'Follow the phone'), ('light', 'Light'), ('dark', 'Dark'), ('black', 'Black')]
+
+
+def cur(file, names):
+    return ' aria-current="page"' if file in names else ''
 
 
 def shell(file, title, desc, body):
@@ -52,7 +56,7 @@ def shell(file, title, desc, body):
 <footer>
   <div class="wrap">
     <span class="by">Neat Nest by <a href="https://zanoski.com">Marko Zanoski</a></span>
-    <nav aria-label="Footer"><a href="{SITE}">Home</a><a href="index.html"{" aria-current=\"page\"" if file in ("index.html", "guide.html", "faq.html") else ""}>User guide</a><a href="report.html"{" aria-current=\"page\"" if file == "report.html" else ""}>Report a bug</a><a href="{SITE}/privacy">Privacy</a><a href="{SITE}/terms">Terms</a></nav>
+    <nav aria-label="Footer"><a href="index.html"{cur(file, ("index.html", "guide.html", "faq.html"))}>User guide</a><a href="changelog.html"{cur(file, ("changelog.html",))}>What&#39;s new</a><a href="whitepaper.html"{cur(file, ("whitepaper.html",))}>White paper</a><a href="report.html"{cur(file, ("report.html",))}>Report a bug</a><a href="privacy.html"{cur(file, ("privacy.html",))}>Privacy</a><a href="terms.html"{cur(file, ("terms.html",))}>Terms</a></nav>
     <div class="looks" role="group" aria-label="Look"><span aria-hidden="true">Look</span>{looks}</div>
     <p class="lic">Guide text and images are shared under CC BY 4.0. The Neat Nest app itself is proprietary.</p>
   </div>
@@ -230,7 +234,7 @@ FAQ = '''    <p class="kicker">Questions</p>
     <h2>What is free, and what is Pro?</h2>
     <p>Free: opening, editing and saving JSON and text, Format, Compact and Sort keys, the line and column of an error, find and replace, and the four looks. Pro, one payment through Google Play, adds the Tree and Table views with the JSONPath filter, Compare, and the 20 editor themes. People who installed Neat Nest before it went free keep every tool on that install, with nothing more to pay. See <a href="guide.html#pro">Pro</a>.</p>
     <h2>Does Neat Nest send my files anywhere?</h2>
-    <p>No. It has no internet access at all. See the <a href="https://neatnest.zanoski.com/privacy">privacy policy</a>.</p>
+    <p>No. It has no internet access at all. See the <a href="privacy.html">privacy policy</a>.</p>
     </article>'''
 
 REPORT = f'''    <p class="kicker">Report</p>
@@ -260,6 +264,10 @@ REPORT = f'''    <p class="kicker">Report</p>
     <p>Prefer not to use GitHub? Write to support@zanoski.com (<a href="mailto:support@zanoski.com">write an email</a>).</p>
     </article>'''
 
+def loadpage(n):
+    return (HERE / 'src/pages' / n).read_text().rstrip('\n')
+
+
 (ROOT / 'style.css').write_text((HERE / 'src/tokens.css').read_text() + '\n' + (HERE / 'src/style.css').read_text())
 print('built style.css')
 
@@ -277,6 +285,18 @@ for (file, title), desc, body in zip(PAGES,
             f = part.strip().split(' ')[0]
             if f and '.' in f and not (ROOT / f).exists():
                 bad += 1; print(file, 'missing', f)
+    (ROOT / file).write_text(html)
+    print('built', file)
+
+for file, title, desc in EXTRA:
+    html = shell(file, title, desc, loadpage(file))
+    text = re.sub(r'<[^>]+>', ' ', re.sub(r'<(style|script)[\s\S]*?</\1>', '', html))
+    for m in re.finditer(r'\s[-–—]\s|–|—', text):
+        bad += 1; print(file, 'dash near', text[max(0, m.start() - 30):m.end() + 30].replace('\n', ' '))
+    for m in re.finditer(r'(?:src|href|srcset)="([^"#?:]+)"', html):
+        f = m.group(1)
+        if f and '.' in f and not (ROOT / f).exists():
+            bad += 1; print(file, 'missing', f)
     (ROOT / file).write_text(html)
     print('built', file)
 sys.exit(1 if bad else 0)
