@@ -191,6 +191,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
 
     <h2 id="settings">Settings</h2>
     <p>Settings is the last item in the bar. It is a short list. Each row opens its own page with Back at the top. Each row shows the current setting, like the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.29:</strong> Settings choices open in a drawer, so pages are shorter. Results show on the page, with no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began. A system restart does not count as an app crash, so your setup stays as it is.</p>
     <p><strong>New in 1.26:</strong> A chosen option shows a blue border, not a tick. Menus mark the chosen row with a border, not a tick. Restore purchase shows what Google Play answered.</p>
     <p><strong>New in 1.23:</strong> Language names fit their tiles and never break inside a word. The labels of the Quick actions widget shrink to fit. They are not cut.</p>
     <p><strong>New in 1.18:</strong> A big file no longer freezes the screen when you save it. A pasted query with deeply nested brackets does not hang or crash. A slice with a huge step now works. The app opens faster.</p>
