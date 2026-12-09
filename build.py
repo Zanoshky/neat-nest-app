@@ -95,14 +95,14 @@ def toc(items):
 
 INDEX = f'''    <p class="kicker">User guide</p>
     <h1>Neat Nest</h1>
-    <p class="lead">A text editor for Android that turns into a JSON viewer, formatter and compare tool. It has Text, Tree and Table views, a JSONPath filter and a structural compare. You can open, edit, format and check JSON and text for free. Pro is one payment and adds Tree, Table, Compare and the editor themes. The app has no ads and works offline. This guide is for Neat Nest 1.23.</p>
+    <p class="lead">Neat Nest is a text editor for Android. It becomes a JSON viewer, formatter and compare tool. It has Text, Tree and Table views, a JSONPath filter and a structural compare. You can open, edit, format and check JSON and text for free. Pro is one payment. Pro adds Tree, Table, Compare and the editor themes. The app has no ads. It works offline. This guide is for Neat Nest 1.23.</p>
     <div class="shots">
-      {shot("0-home", "Home: Open a file, tiles for New JSON, New text, Paste and Compare JSON, the open documents, and the bar with Home, Recent and Settings.", "Home", False)}
-      {shot("1-text", "The Text view with line numbers and JSON colours, the tool row above and undo and redo below.", "Text view", False)}
-      {shot("2-tree", "The Tree view with the JSONPath filter box and open objects. Each value has a colour for its type.", "Tree view")}
-      {shot("3-compare", "Compare: two versions of a file, 1 added, 2 removed and 3 changed, with the changed version number marked.", "Compare")}
-      {shot("4-table", "The Table view of an array of orders, with id, customer name and customer city columns.", "Table view")}
-      {shot("7-settings", "Settings: Look, Text and keys, Opening files, Widgets, Privacy, and Help and feedback. Each opens its own page.", "Settings")}
+      {shot("0-home", "Home: Open a file. The tiles are New JSON, New text, Paste and Compare JSON. The open documents show. The bar has Home, Recent and Settings.", "Home", False)}
+      {shot("1-text", "The Text view shows line numbers and JSON colours. The tool row is above. Undo and redo are below.", "Text view", False)}
+      {shot("2-tree", "The Tree view has the JSONPath filter box and open objects. Each value has a colour for its type.", "Tree view")}
+      {shot("3-compare", "Compare: This view shows two versions of a file. It shows 1 added, 2 removed and 3 changed. The changed version number is marked.", "Compare")}
+      {shot("4-table", "The Table view shows an array of orders. The columns are id, customer name and customer city.", "Table view")}
+      {shot("7-settings", "Settings: The sections are Look, Text and keys, Opening files, Widgets, Privacy, and Help and feedback. Each section opens its own page.", "Settings")}
     </div>
     <div class="keys cta">
       <a class="key filled" href="guide.html">Read the guide</a>
@@ -110,148 +110,146 @@ INDEX = f'''    <p class="kicker">User guide</p>
     </div>
     <h2 style="margin-top:48px">In this guide</h2>
     {toc([("guide.html#home", "Home and the bar"), ("guide.html#recent", "Recent files"), ("guide.html#open", "Open and save a file"), ("guide.html#text", "The Text view"), ("guide.html#tree", "The Tree view"), ("guide.html#table", "The Table view"), ("guide.html#filter", "JSONPath filter"), ("guide.html#compare", "Compare two JSON files"), ("guide.html#big", "Big files"), ("guide.html#widgets", "Widgets and shortcuts"), ("guide.html#settings", "Settings"), ("guide.html#pro", "Pro")])}'''
-
 GUIDE = f'''    <p class="kicker">Guide</p>
     <h1>How Neat Nest works</h1>
     <p class="lead">Every screen of Neat Nest 1.1.4, in the order you see them.</p>
     <article>
     <h2 id="home">Home and the bar</h2>
-    <p>A bar at the bottom has Home, Recent and Settings. Each is one tap from the others. To go back to the top of the screen you are on, tap its item in the bar.</p>
-    <p>Home has the name at the top. Under the name, Home has Open a file and four tiles: New JSON, New text, Paste and Compare JSON. Each tile has its icon beside its name. A phone shows two tiles across. A wide screen shows four. Paste starts a document from the text you copied last.</p>
-    <p>Open documents lists the documents you work on. Each document shows if you saved it. Its three dots give Open, Compare with another JSON and Close.</p>
-    <p>Recent files shows the last four files you opened (six on a tablet). It ends in a See all row that opens Recent. The three dots of a recent file can remove it from the list. On the first start, you have no open document. Try the sample opens a small JSON file for you to try the views.</p>
-    <p>On your home screen has the two widget keys: Quick actions widget and Recent files widget. On a tablet, the open files and the recent files are in a column on the right.</p>
-    {pair(("0-home", "Home with four open documents, and the bar with Home, Recent and Settings.", "Home"), ("9-more", "The More menu as a sheet from the bottom.", "The More menu"))}
+    <p>A bar at the bottom has Home, Recent and Settings. Each item is one tap from the others. To go to the top of the current screen, tap its item in the bar.</p>
+    <p>The name is at the top of Home. Under the name are Open a file and four tiles: New JSON, New text, Paste and Compare JSON. Each tile has its icon beside its name. A phone shows two tiles across. A wide screen shows four. Paste starts a document from the text that you copied last.</p>
+    <p>Open documents shows the documents you work on. Each document shows whether you saved it. Its three dots give Open, Compare with another JSON and Close.</p>
+    <p>Recent files shows the last four files you opened. On a tablet, it shows six. The list ends with a See all row. That row opens Recent. The three dots of a recent file can remove it from the list. On the first start, you have no open document. Tap Try the sample to open a small JSON file. Use it to try the views.</p>
+    <p>Your home screen has two widget keys: Quick actions widget and Recent files widget. On a tablet, the open files and the recent files are in a column on the right.</p>
+    {pair(("0-home", "Home shows four open documents. The bar shows Home, Recent and Settings.", "Home"), ("9-more", "The More menu opens as a sheet from the bottom.", "The More menu"))}
 
     <h2 id="recent">Recent files</h2>
-    <p>Recent is the middle item of the bar. It lists the files you opened before, up to the last 12. Tap a file to open it again. Its three dots give Remove from recent files. Until you open and close a file, the screen says No recent files.</p>
+    <p>Recent is the middle item of the bar. It lists the files you opened, up to the last 12. Tap a file to open it again. Its three dots give Remove from recent files. Until you open and close a file, the screen says No recent files.</p>
 
     <h2 id="open">Open and save a file</h2>
-    <p>Tap Open a file. Then pick the file in the file picker of Android. You can also start from another app. Tap a .json or .txt file in Files, Gmail or Drive. Then pick Neat Nest.</p>
-    <p>When Android asks, tap Always. Then Android opens such files in Neat Nest every time.</p>
-    <p>Sometimes another app already opens JSON files. Then Home shows the name of that app and a button to its app info. In the app info, tap Open by default, then Clear defaults. Show me how explains the steps. Got it hides the card.</p>
-    <p>You can also Share a file or some text to Neat Nest. You can also select JSON in any app. Then pick Open in Neat Nest from the menu that shows.</p>
-    <p>Neat Nest keeps everything you type on the phone as you type. The line under the name shows the state of the file: Saved, Changes not saved, or Not saved to a file. The save button at the top writes to the same file. The three dots at the top right open More, a sheet from the bottom:</p>
+    <p>Tap Open a file. Then pick the file in the Android file picker. You can also start from another app. In Files, Gmail or Drive, tap a .json or .txt file. Then pick Neat Nest.</p>
+    <p>When Android asks, tap Always. Android then opens such files in Neat Nest every time.</p>
+    <p>Sometimes another app already opens JSON files. Then Home shows the name of that app. Home also shows a button to its app info. In the app info, tap Open by default. Then tap Clear defaults. Show me how explains the steps. Got it hides the card.</p>
+    <p>You can also share a file or some text to Neat Nest. You can also select JSON in any app. Then pick Open in Neat Nest from the menu.</p>
+    <p>Neat Nest keeps everything you type on the phone. It keeps the text as you type. The line under the name shows the file state: Saved, Changes not saved, or Not saved to a file. The save button at the top writes to the same file. The three dots at the top right open More. More is a sheet from the bottom:</p>
     <dl class="plate">
-      <dt>Save and Save as</dt><dd>Save writes to the file. Save as writes a copy to a place you pick. A document that has no file asks where to save the first time. In Compare there is also Save the right side.</dd>
-      <dt>Share</dt><dd>Sends the text to another app.</dd>
-      <dt>Find and replace</dt><dd>Opens the find bar. See the Text view.</dd>
-      <dt>Compare with another JSON</dt><dd>Starts Compare. While Compare is on, it shows Exit compare.</dd>
-      <dt>Treat as plain text, or Treat as JSON</dt><dd>Changes a file between the JSON views and plain text.</dd>
-      <dt>Wrap long lines</dt><dd>It is on when it has a tick.</dd>
-      <dt>Settings</dt><dd>Opens Settings over the editor. Back is at the top.</dd>
-      <dt>Close this document</dt><dd>It is last, in red. It removes the document from Neat Nest. Your file stays where it is. If you never saved the text to a file, the app asks first.</dd>
+      <dt>Save and Save as</dt><dd>Save writes to the file. Save as writes a copy to a place you pick. A document with no file asks where to save it the first time. In Compare, there is also Save the right side.</dd>
+      <dt>Share</dt><dd>It sends the text to another app.</dd>
+      <dt>Find and replace</dt><dd>It opens the find bar. See the Text view.</dd>
+      <dt>Compare with another JSON</dt><dd>It starts Compare. While Compare is on, this item shows Exit compare.</dd>
+      <dt>Treat as plain text, or Treat as JSON</dt><dd>It changes a file between the JSON views and plain text.</dd>
+      <dt>Wrap long lines</dt><dd>A tick shows that it is on.</dd>
+      <dt>Settings</dt><dd>It opens Settings over the editor. Back is at the top.</dd>
+      <dt>Close this document</dt><dd>It is the last item, in red. It removes the document from Neat Nest. Your file stays where it is. If you never saved the text to a file, the app asks first.</dd>
     </dl>
-    <p>A document that you never saved to a file gets its name from you. To change the name, tap the name at the top.</p>
+    <p>You name a document that you never saved to a file. To change the name, tap the name at the top.</p>
 
     <h2 id="text">The Text view</h2>
-    <p>For JSON, the Text, Tree and Table tabs are under the top bar. The tools are in a row under the tabs: Format, Compact, Sort keys, Wrap, Find and Copy all. In the Tree view, the row has Expand all and Collapse all. On a phone, the tools are icons. To see the name of an icon, touch and hold it. On a wide screen, the tools show their names.</p>
+    <p>For JSON, the tabs are under the top bar: Text, Tree and Table. A row of tools is under the tabs: Format, Compact, Sort keys, Wrap, Find and Copy all. In the Tree view, the row has Expand all and Collapse all. On a phone, the tools are icons. To see the name of an icon, touch and hold it. On a wide screen, the tools show their names.</p>
     <dl class="plate">
       <dt>Line numbers and colours</dt><dd>Keys, strings, numbers and true, false and null each have a colour. To turn off colours or line numbers, go to Settings, Text and keys.</dd>
-      <dt>Status</dt><dd>The status is at the bottom. It shows Valid JSON. If there is an error, it shows the line and column of the first error and what is wrong. It also shows the line count and the size. To jump to an error, tap it.</dd>
-      <dt>Undo, redo and the path</dt><dd>Under the status are undo and redo. Next to them is the path of the value under the cursor, like <code>$.orders[3].total</code>, with a copy button. While the keyboard is up, the two rows become one.</dd>
-      <dt>Key row</dt><dd>It is over the keyboard: {{ }} [ ] : , " and Tab. To turn it off, go to Settings, Text and keys.</dd>
-      <dt>Wrap</dt><dd>Wrap folds long lines to the screen. If you turn it off, each line stays one line. Then the text scrolls sideways and up and down.</dd>
+      <dt>Status</dt><dd>The status is at the bottom. It shows Valid JSON. If there is an error, it shows the line and column of the first error. It also shows what is wrong. It shows the line count and the size, too. To jump to an error, tap it.</dd>
+      <dt>Undo, redo and the path</dt><dd>Undo and redo are under the status. Next to them is the path of the value under the cursor, like <code>$.orders[3].total</code>. A copy button is also there. While the keyboard is up, the two rows become one.</dd>
+      <dt>Key row</dt><dd>It sits over the keyboard: {{ }} [ ] : , " and Tab. To turn it off, go to Settings, Text and keys.</dd>
+      <dt>Wrap</dt><dd>Wrap folds long lines to fit the screen. If you turn it off, each line stays on one line. Then the text scrolls sideways and up and down.</dd>
       <dt>Find and replace</dt><dd>The search tool opens find and replace. It has Previous, Next, Replace and All.</dd>
-      <dt>Format, Compact, Sort keys</dt><dd>Format indents with 2 spaces. In Settings, Text and keys, you can change it to 4. Compact removes the spaces. Sort keys puts the keys of every object in order. They work from any view. Numbers keep their exact digits.</dd>
+      <dt>Format, Compact, Sort keys</dt><dd>Format indents with 2 spaces. To use 4 spaces, go to Settings, Text and keys. Compact removes the spaces. Sort keys puts the keys of every object in order. These tools work from any view. Numbers keep their exact digits.</dd>
     </dl>
-    {pair(("1-text", "The Text view of a JSON file.", "Text view"), ("6-error", "Invalid JSON: line 7 is marked and the status says a comma before a closing brace is not allowed.", "An error, with its line and column"))}
+    {pair(("1-text", "The Text view shows a JSON file.", "Text view"), ("6-error", "Invalid JSON. Line 7 is marked. The status says a comma before a closing brace is not allowed.", "The error shows its line and column."))}
 
     <h2 id="tree">The Tree view</h2>
-    <p>Tap an object or array to open or close it. Tap a value, or the three dots on any row, to see these items: Edit value, Copy value, Copy path, Open everything inside (on an object or array) and Delete. Delete is last, in red. Typed values keep their type. <code>42</code> is a number, <code>true</code> is a boolean and <code>null</code> is null. Anything else is text.</p>
+    <p>Tap an object or array to open or close it. Tap a value, or the three dots on any row, to see these items: Edit value, Copy value, Copy path, Open everything inside (on an object or array) and Delete. Delete is last, in red. Typed values keep their type. <code>42</code> is a number. <code>true</code> is a boolean. <code>null</code> is null. Anything else is text.</p>
     <p>Expand all and Collapse all are in the tool row. Arrays show 200 items at a time. A Show more row is at the end. A tree edit writes the whole file back, formatted.</p>
 
     <h2 id="table">The Table view</h2>
-    <p>An array of objects becomes a table. So does an object that holds an array of objects. Nested keys become dotted columns like <code>customer.city</code>. To sort a column, tap its header. Tap again to sort down. Tap again to go back.</p>
-    <p>Tap a cell to see all of it and copy it. Tables show the first 1,000 rows.</p>
-    {pair(("2-tree", "The Tree view with the filter box.", "Tree view"), ("4-table", "The Table view of an array of orders.", "Table view"))}
+    <p>An array of objects becomes a table. An object that holds an array of objects also becomes a table. Nested keys become dotted columns, like <code>customer.city</code>. To sort a column, tap its header. Tap it again to sort down. Tap it once more to go back.</p>
+    <p>Tap a cell to see all of it and to copy it. Tables show the first 1,000 rows.</p>
+    {pair(("2-tree", "The Tree view shows the filter box.", "Tree view"), ("4-table", "The Table view shows an array of orders.", "Table view"))}
 
     <h2 id="filter">JSONPath filter</h2>
     <p>In the Tree and Table views, type a query in the filter box at the top:</p>
     <dl class="plate">
-      <dt>$.store.book[0].title</dt><dd>names and indexes. The first $ is optional.</dd>
-      <dt>items[-1] and items[1:3]</dt><dd>items from the end, and slices</dd>
-      <dt>$.a[*] and $..id</dt><dd>every child, and every id at any depth</dd>
-      <dt>users[?(@.age &gt;= 18)]</dt><dd>filters with == != &lt; &lt;= &gt; &gt;=, =~ /regex/i, &amp;&amp;, || and !</dd>
+      <dt>$.store.book[0].title</dt><dd>This selects names and indexes. The first $ is optional.</dd>
+      <dt>items[-1] and items[1:3]</dt><dd>This selects items from the end and slices.</dd>
+      <dt>$.a[*] and $..id</dt><dd>This selects every child. It also selects every id at any depth.</dd>
+      <dt>users[?(@.age &gt;= 18)]</dt><dd>Filters use these operators: == != &lt; &lt;= &gt; &gt;=, =~ /regex/i, &amp;&amp;, || and !.</dd>
     </dl>
-    <p>The box shows how many items match. Tap a match to see Show in the tree, Copy value and Copy path. In the Table view, the matches become the rows. The cross clears the filter.</p>
-    {pair(("5-query", "A filter for open orders in the Table view, with 12 matches as rows.", "A filter in the Table view"), ("2-tree", "The filter box over the Tree view.", "The filter box in the Tree view"))}
+    <p>The box shows how many items match. Tap a match to see Show in the tree, Copy value and Copy path. In the Table view, the matches are the rows. The cross clears the filter.</p>
+    {pair(("5-query", "A filter for open orders. The Table view shows 12 matches as rows.", "A filter in the Table view"), ("2-tree", "The filter box is above the Tree view.", "The filter box in the Tree view"))}
 
     <h2 id="compare">Compare two JSON files</h2>
-    <p>You can start Compare in three ways. Use More, Compare with another JSON, or the Compare JSON tile on Home, or the Quick actions widget. Then pick the second JSON: Open a file, Paste from the clipboard, another open document, or Empty, I will type or paste. Key order and formatting are not changes. Compare lines up array items by value.</p>
-    <p>A bar under the top bar has Exit and Swap sides. When there is a difference, it also has Previous and Next, with your place, like 1 of 6. Under the bar are the counts: added, removed, changed and the same. Tap a count to list those changes and go to one.</p>
-    <p>In the Tree view, a tilde marks a changed value, a plus marks an added value and a minus marks a removed value. Each mark has its own colour. On a tablet or in landscape, the two sides are next to each other. On a phone, the Left and Right tabs switch between the sides.</p>
-    {pair(("3a-compare-pick", "Compare with: Open a file, or Empty, I will type or paste.", "Pick the second JSON"), ("3-compare", "Compare with the counts and the changed version number marked.", "Compare"))}
+    <p>You can start Compare in three ways. Use More, then Compare with another JSON. Or use the Compare JSON tile on Home. Or use the Quick actions widget. Then pick the second JSON. The choices are: Open a file, Paste from the clipboard, another open document, or Empty, I will type or paste. Key order and formatting are not changes. Compare lines up array items by value.</p>
+    <p>A bar under the top bar has Exit and Swap sides. If there is a difference, the bar also has Previous and Next. It shows your place, like 1 of 6. Under the bar, the counts show added, removed, changed and the same. Tap a count to list those changes. Then go to one.</p>
+    <p>In the Tree view, a tilde marks a changed value. A plus marks an added value. A minus marks a removed value. Each mark has its own colour. On a tablet or in landscape, the two sides are next to each other. On a phone, the Left and Right tabs switch the side.</p>
+    {pair(("3a-compare-pick", "The Compare with choices: Open a file, or Empty, I will type or paste.", "Pick the second JSON"), ("3-compare", "Compare shows the counts. It marks the changed version number.", "Compare"))}
 
     <h2 id="big">Big files</h2>
-    <p>Neat Nest opens files up to 20 MB. For files up to approximately 800 KB, the Text view edits everything. For bigger files, the Text view reads the file and scrolls it smoothly. To move fast, drag the right edge. To change values in a big file, use the Tree view or use Format, Sort keys and Replace all.</p>
+    <p>Neat Nest opens files up to 20 MB. For files up to approximately 800 KB, the Text view edits everything. For bigger files, the Text view reads the file. It scrolls smoothly. To move fast, drag the right edge. To change values in a big file, use the Tree view. Or use Format, Sort keys and Replace all.</p>
 
     <h2 id="widgets">Widgets and shortcuts</h2>
-    <p>Neat Nest has two widgets: Quick actions (Open, New, Paste, Compare) and Recent files. To add them, use the keys on Home, or use Settings, Widgets, or use the widget list of your home screen. To see the same shortcuts, touch and hold the app icon.</p>
+    <p>Neat Nest has two widgets: Quick actions (Open, New, Paste, Compare) and Recent files. To add a widget, use the keys on Home. Or use Settings, then Widgets. Or use the widget list of your home screen. To see the same shortcuts, touch and hold the app icon.</p>
 
     <h2 id="settings">Settings</h2>
-    <p>Settings is the last item in the bar. It is a short list. Each row opens its own page with Back at the top. Each row shows the current setting, like the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
-    <p><strong>New in 1.29:</strong> Settings choices open in a drawer, so pages are shorter. Results show on the page, with no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began. A system restart does not count as an app crash, so your setup stays as it is.</p>
-    <p><strong>New in 1.26:</strong> A chosen option shows a blue border, not a tick. Menus mark the chosen row with a border, not a tick. Restore purchase shows what Google Play answered.</p>
-    <p><strong>New in 1.23:</strong> Language names fit their tiles and never break inside a word. The labels of the Quick actions widget shrink to fit. They are not cut.</p>
+    <p>Settings is the last item in the bar. It is a short list. Each row opens its own page. Back is at the top of each page. Each row shows the current setting, for example the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.29:</strong> Settings choices open in a drawer. So pages are shorter. Results show on the page. There are no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began. A system restart does not count as an app crash. Your setup stays as it is.</p>
+    <p><strong>New in 1.26:</strong> A chosen option shows a blue border. It does not show a tick. Menus mark the chosen row with a border. Restore purchase shows what Google Play answered.</p>
+    <p><strong>New in 1.23:</strong> Language names fit their tiles. They never break inside a word. The labels of the Quick actions widget shrink to fit. They are not cut.</p>
     <p><strong>New in 1.18:</strong> A big file no longer freezes the screen when you save it. A pasted query with deeply nested brackets does not hang or crash. A slice with a huge step now works. The app opens faster.</p>
     <p><strong>New in 1.16:</strong> Text sizes are simpler and easier to read.</p>
     <p><strong>New in 1.15:</strong> Titles are smaller and easier to read.</p>
-    <p><strong>New in 1.14:</strong> Settings is tidier. About and widgets have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.14:</strong> Settings is tidier. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
     <dl class="plate">
-      <dt>Look</dt><dd>Four tiles: Follow the phone (Light by day, Dark at night), Default Light, Default Dark and Black (true black for OLED). These four have a contrast of 7:1. Under them is Editor themes: 20 popular editor themes such as Dracula, One Dark Pro, Nord and Solarized, in their own colours. A sample of the editor is also there.</dd>
-      <dt>Text and keys</dt><dd>Text size from 10 to 20 (14 is the default). Indent when formatting (2 or 4 spaces). Wrap long lines, Line numbers, JSON colours and Bracket and quote keys over the keyboard. Plain text files in a reading font, not mono.</dd>
+      <dt>Look</dt><dd>There are four tiles: Follow the phone (Light by day, Dark at night), Default Light, Default Dark and Black (true black for OLED). These four have a contrast of 7:1. Below them is Editor themes. It has 20 popular editor themes, such as Dracula, One Dark Pro, Nord and Solarized. Each theme keeps its own colours. A sample of the editor is also there.</dd>
+      <dt>Text and keys</dt><dd>Text size goes from 10 to 20. The default is 14. Indent when formatting: 2 or 4 spaces. Use these switches: Wrap long lines, Line numbers, JSON colours and Bracket and quote keys over the keyboard. Plain text files use a reading font, not mono.</dd>
       <dt>Opening files</dt><dd>It shows which app opens JSON files on this phone now. It also has How to open files.</dd>
       <dt>Widgets</dt><dd>Opens a page with a preview of the Quick actions widget and the Recent files widget. Tap one to add it.</dd>
-      <dt>Privacy</dt><dd>The promises on red ban chips. The one permission Neat Nest has (Google Play billing, for Pro) and why. The permissions it never asks for. What happens to the files you open. The privacy policy.</dd>
-      <dt>Pro</dt><dd>What Pro adds, and Restore purchase. See Pro below.</dd>
-      <dt>Help and feedback</dt><dd>User guide, Report a bug or ask for a feature, Privacy policy, and the font and icon credits.</dd>
+      <dt>Privacy</dt><dd>It lists the promises on red ban chips. It lists the one permission Neat Nest has, Google Play billing for Pro, and why it has it. It lists the permissions Neat Nest never asks for. It explains what happens to the files you open. It links the privacy policy.</dd>
+      <dt>Pro</dt><dd>This shows what Pro adds. It also has Restore purchase. See Pro below.</dd>
+      <dt>Help and feedback</dt><dd>This has these items: User guide, Report a bug or ask for a feature, Privacy policy, and the font and icon credits.</dd>
     </dl>
-    <p>About is the last row. It opens a page with Neat Nest, its version, what it does with your data and the credits.</p>
+    <p>About is the last row. It opens a page. The page shows Neat Nest, its version, what it does with your data and the credits.</p>
     <p>Neat Nest follows the font size of Android up to 200% and works with TalkBack.</p>
-    {pair(("7-settings", "Settings: the list of pages, Support the developer, and the bar.", "Settings"), ("8-privacy", "Settings, Privacy: the promises on red ban chips and the permissions it never asks for.", "Privacy"))}
+    {pair(("7-settings", "The Settings page lists the pages. It also shows Support the developer and the bar.", "Settings"), ("8-privacy", "The Privacy page shows the promises on red ban chips. It also shows the permissions Neat Nest never asks for.", "Privacy"))}
 
     <h2 id="pro">Pro</h2>
     <p>You can open, edit, format and check JSON and text in Neat Nest for free. Pro is one payment. It adds the Tree view, the Table view with the JSONPath filter, Compare and the 20 popular editor themes. Google Play shows the price in your currency. If you bought Neat Nest, you own every one of them. You pay nothing more.</p>
-    <p>These stay free in Neat Nest: opening, editing and saving JSON and text, Format, Compact and Sort keys, and the line and column of an error. Find and replace and everything in the Text view also stay free. The four looks stay free too: Follow the phone, Default Light, Default Dark and Black.</p>
-    <p>Without Pro, the Tree and Table tabs have a small lock. Compare and the editor themes say Pro. If you tap one, a sheet opens from the bottom. It shows what Pro adds, with Get Pro and Not now.</p>
-    <p>Settings, Pro is the full page. It shows what you get and what stays free.</p>
-    <p>It also has Restore purchase. Restore purchase asks Google Play again on a new phone. Since 1.26, it shows what Google Play answered. Pro is one payment through Google Play. It is yours for good. There is no subscription and no account.</p>
+    <p>These features stay free: opening, editing and saving JSON and text, Format, Compact and Sort keys, and the line and column of an error. Find and replace stay free. So does everything in the Text view. The four looks stay free too: Follow the phone, Default Light, Default Dark and Black.</p>
+    <p>Without Pro, the Tree and Table tabs show a small lock. Compare and the editor themes say Pro. If you tap one, a sheet opens from the bottom. The sheet shows what Pro adds. It has Get Pro and Not now.</p>
+    <p>The Pro page in Settings is the full page. It shows what you get and what stays free.</p>
+    <p>The page also has Restore purchase. Restore purchase asks Google Play again on a new phone. Since 1.26, it shows what Google Play answered. Pro is one payment through Google Play. It is yours for good. There is no subscription and no account.</p>
     </article>'''
-
 FAQ = '''    <p class="kicker">Questions</p>
     <h1>Questions and fixes</h1>
     <article>
-    <h2>Neat Nest is not in the list when I tap a file</h2>
-    <p>Some apps send JSON files as an unknown type. Open Neat Nest and use Open a file. Or Share the file to Neat Nest.</p>
+    <h2>Neat Nest is not in the list when you tap a file</h2>
+    <p>Some apps send JSON files as an unknown type. Open Neat Nest and tap Open a file. Or use Share on the file, then pick Neat Nest.</p>
     <h2>Another app keeps opening my JSON files</h2>
-    <p>The Home screen of Neat Nest shows the name of that app. Open its app info, tap Open by default, then Clear defaults. Next time, pick Neat Nest and Always. Settings, Opening files shows which app opens them now.</p>
+    <p>The Home screen of Neat Nest shows the name of that app. Open its app info. Tap Open by default, then tap Clear defaults. Next time, pick Neat Nest and tap Always. To see which app opens files now, go to Settings, Opening files.</p>
     <h2>It says the file is read only here</h2>
     <p>The app that gave the file did not allow writes to it. Save makes a copy in a place you pick. If you open the file with Open a file, you can usually save to it.</p>
     <h2>The Tree view says the document is not valid JSON</h2>
-    <p>Go to the Text view. The status at the bottom shows the line and column of the first problem. Tap it to jump there. These problems are common: a comma before } or ], single quotes, and comments. JSON does not allow them.</p>
+    <p>Go to the Text view. The status at the bottom shows the line and column of the first problem. Tap it to jump there. These problems are common. Examples: a comma before } or ], single quotes and comments. JSON does not allow any of them.</p>
     <h2>A warning says a number may be rounded</h2>
     <p>Many other apps and languages cannot keep numbers over 9007199254740991 exactly. They also cannot keep numbers with more than 17 digits exactly. Neat Nest keeps them as written. The warning is for the app that reads the file next.</p>
     <h2>Copy says the text is too big for the clipboard</h2>
-    <p>The clipboard of Android holds approximately a megabyte. For bigger text, use Share or Save as.</p>
+    <p>The Android clipboard holds approximately one megabyte. For bigger text, use Share or Save as.</p>
     <h2>Where did the compare button go?</h2>
-    <p>Since 1.1.0, the top bar of the editor has only Save and More. Compare is in More, Compare with another JSON. It is also on the Compare JSON tile of Home and in the Quick actions widget.</p>
+    <p>Since 1.1.0, the top bar of the editor has only Save and More. Compare is in More. Choose Compare with another JSON. It is also on the Compare JSON tile of Home and in the Quick actions widget.</p>
     <h2>Can it open files from Google Drive or OneDrive?</h2>
-    <p>Yes, through the file picker of Android. Sign in to a cloud storage app such as Google Drive or OneDrive on your phone. Then the picker shows its files in the list of places. Or open the file from inside that app and pick Neat Nest. Neat Nest never goes online and needs no account. So it has no sign in of its own.</p>
+    <p>Yes, through the file picker of Android. Sign in to a cloud storage app on your phone, such as Google Drive or OneDrive. Then the picker shows its files in the list of places. Or open the file from inside that app and pick Neat Nest. Neat Nest never goes online. It needs no account, so it has no sign in of its own.</p>
     <h2>Where did Settings go?</h2>
-    <p>Since 1.1.2, Settings is the last item in the bar at the bottom, beside Home and Recent. In the editor, More, Settings also opens it.</p>
+    <p>Since 1.1.2, Settings is the last item in the bar at the bottom, beside Home and Recent. In the editor, you can also open it from More, then Settings.</p>
     <h2>What is free, and what is Pro?</h2>
-    <p>Free: opening, editing and saving JSON and text, Format, Compact and Sort keys, the line and column of an error, find and replace, and the four looks. Pro is one payment through Google Play. It adds the Tree and Table views with the JSONPath filter, Compare, and the 20 editor themes. Some people installed Neat Nest before it went free. They keep every tool on that install and pay nothing more. See <a href="guide.html#pro">Pro</a>.</p>
+    <p>Free includes these features. You can open, edit and save JSON and text. You can use Format, Compact and Sort keys. You can see the line and column of an error.</p>
+    <p>Free also includes find and replace, and the four looks. Pro is one payment through Google Play. Pro adds the Tree and Table views with the JSONPath filter, Compare and the 20 editor themes. Some people installed Neat Nest before it went free. They keep every tool on that install and pay nothing more. See <a href="guide.html#pro">Pro</a>.</p>
     <h2>Does Neat Nest send my files anywhere?</h2>
-    <p>No. It has no internet access at all. See the <a href="privacy.html">privacy policy</a>.</p>
+    <p>No. Neat Nest has no internet access at all. See the <a href="privacy.html">privacy policy</a>.</p>
     </article>'''
-
 REPORT = f'''    <p class="kicker">Report</p>
     <h1>Report a bug or ask for a feature</h1>
-    <p class="lead">Did you find a fault, or do you have an idea? Tell us on GitHub. You only need a free GitHub account.</p>
+    <p class="lead">Did you find a fault? Or do you have an idea? Tell us on GitHub. You need only a free GitHub account.</p>
     <ul class="plate feat report">
-      <li class="fr"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 2 1.9 1.9M14.1 3.9 16 2M9 7.1v-1a3 3 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6M12 20v-9M6.5 13H3M21 13h-3.5"/></svg></span><div><b>Bug report</b><span>Something does not work, looks wrong or stops.</span></div><a class="key filled" href="{REPO}/issues/new?template=bug_report.yml">Report a bug</a></li>
-      <li class="fr"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></svg></span><div><b>Feature request</b><span>Something that you want Neat Nest to do.</span></div><a class="key tonal" href="{REPO}/issues/new?template=feature_request.yml">Ask for a feature</a></li>
+      <li class="fr"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 2 1.9 1.9M14.1 3.9 16 2M9 7.1v-1a3 3 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6M12 20v-9M6.5 13H3M21 13h-3.5"/></svg></span><div><b>Bug report</b><span>Something does not work. It looks wrong or it stops.</span></div><a class="key filled" href="{REPO}/issues/new?template=bug_report.yml">Report a bug</a></li>
+      <li class="fr"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></svg></span><div><b>Feature request</b><span>Tell us what you want Neat Nest to do.</span></div><a class="key tonal" href="{REPO}/issues/new?template=feature_request.yml">Ask for a feature</a></li>
     </ul>
     <article>
     <h2>Before you write</h2>
@@ -262,17 +260,16 @@ REPORT = f'''    <p class="kicker">Report</p>
     </ul>
     <h2>What helps</h2>
     <dl class="plate">
-      <dt>App version</dt><dd>Open Neat Nest, Settings, About. It is the last row.</dd>
-      <dt>Phone model and Android version</dt><dd>Android settings, About phone.</dd>
-      <dt>Which view</dt><dd>Text, Tree, Table, Compare, the filter, find and replace, a widget or Settings.</dd>
+      <dt>App version</dt><dd>Open Neat Nest, Settings, About. The app version is the last row.</dd>
+      <dt>Phone model and Android version</dt><dd>Open Android settings. Open About phone.</dd>
+      <dt>Which view</dt><dd>Name the view you used: Text, Tree, Table, Compare, the filter, find and replace, a widget or Settings.</dd>
       <dt>Steps</dt><dd>Write what you did. Write one step on each line.</dd>
       <dt>A small file that shows it</dt><dd>Send it only if it has no private data.</dd>
     </dl>
     <p>Issues on GitHub are public. Do not paste private data, keys or passwords. Crop your screenshots.</p>
     <h2>Other ways</h2>
-    <p>Do you not want to use GitHub? Write to support@zanoski.com (<a href="mailto:support@zanoski.com">write an email</a>).</p>
+    <p>If you do not use GitHub, write to support@zanoski.com (<a href="mailto:support@zanoski.com">write an email</a>).</p>
     </article>'''
-
 def loadpage(n):
     return (HERE / 'src/pages' / n).read_text().rstrip('\n')
 
