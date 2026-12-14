@@ -190,6 +190,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
 
     <h2 id="settings">Settings</h2>
     <p>Settings is the last item in the bar. It is a short list. Each row opens its own page. Back is at the top of each page. Each row shows the current setting, for example the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.30:</strong> Hints, next step marks and live dots pulse about 3 times, then rest. Moving looks run at 30 frames a second. Spinners stop when the app is hidden. More apps is one row. It says Other apps by Zanoshky. It opens the list on its own page, before Privacy.</p>
     <p><strong>New in 1.29:</strong> Settings choices open in a drawer. So pages are shorter. Results show on the page. There are no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began. A system restart does not count as an app crash. Your setup stays as it is.</p>
     <p><strong>New in 1.26:</strong> A chosen option shows a blue border. It does not show a tick. Menus mark the chosen row with a border. Restore purchase shows what Google Play answered.</p>
     <p><strong>New in 1.23:</strong> Language names fit their tiles. They never break inside a word. The labels of the Quick actions widget shrink to fit. They are not cut.</p>
@@ -204,6 +205,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
       <dt>Widgets</dt><dd>Opens a page with a preview of the Quick actions widget and the Recent files widget. Tap one to add it.</dd>
       <dt>Privacy</dt><dd>It lists the promises on red ban chips. It lists the one permission Neat Nest has, Google Play billing for Pro, and why it has it. It lists the permissions Neat Nest never asks for. It explains what happens to the files you open. It links the privacy policy.</dd>
       <dt>Pro</dt><dd>This shows what Pro adds. It also has Restore purchase. See Pro below.</dd>
+      <dt>More apps</dt><dd>This row says Other apps by Zanoshky. It opens the list of our other apps on its own page.</dd>
       <dt>Help and feedback</dt><dd>This has these items: User guide, Report a bug or ask for a feature, Privacy policy, and the font and icon credits.</dd>
     </dl>
     <p>About is the last row. It opens a page. The page shows Neat Nest, its version, what it does with your data and the credits.</p>
@@ -279,7 +281,7 @@ print('built style.css')
 
 bad = 0
 for (file, title), desc, body in zip(PAGES,
-        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.23: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
+        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.30: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
          'Answers to common questions about Neat Nest.', 'How to report a Neat Nest bug or ask for a feature.'],
         [INDEX, GUIDE, FAQ, REPORT]):
     html = shell(file, title, desc, body)
