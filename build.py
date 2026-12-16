@@ -190,6 +190,7 @@ GUIDE = f'''    <p class="kicker">Guide</p>
 
     <h2 id="settings">Settings</h2>
     <p>Settings is the last item in the bar. It is a short list. Each row opens its own page. Back is at the top of each page. Each row shows the current setting, for example the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.31:</strong> Icons and marks stay readable in dark mode on every phone. Phones that force dark mode on apps no longer recolour the app.</p>
     <p><strong>New in 1.30:</strong> More apps is one row. It says Other apps by Zanoshky. It opens the list on its own page, before Privacy.</p>
     <p><strong>New in 1.29:</strong> Settings choices open in a drawer. So pages are shorter. Results show on the page. There are no pop up messages. More apps lists all our apps. A purchase unlocks the page you are on at once. About shows when your plan began. A system restart does not count as an app crash. Your setup stays as it is.</p>
     <p><strong>New in 1.26:</strong> A chosen option shows a blue border. It does not show a tick. Menus mark the chosen row with a border. Restore purchase shows what Google Play answered.</p>
@@ -281,7 +282,7 @@ print('built style.css')
 
 bad = 0
 for (file, title), desc, body in zip(PAGES,
-        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.30: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
+        ['The user guide for Neat Nest, the JSON and text editor for Android.', 'How to use Neat Nest 1.31: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.',
          'Answers to common questions about Neat Nest.', 'How to report a Neat Nest bug or ask for a feature.'],
         [INDEX, GUIDE, FAQ, REPORT]):
     html = shell(file, title, desc, body)
