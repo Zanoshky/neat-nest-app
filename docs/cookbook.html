@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cookbook · Neat Nest user guide</title>
+<meta name="description" content="Short recipes for Neat Nest. Each one takes a few taps.">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<script>try{var l=localStorage.getItem('look');if(l==='light'||l==='dark'||l==='black')document.documentElement.dataset.look=l}catch(e){}</script>
+<meta property="og:title" content="Cookbook · Neat Nest user guide">
+<meta property="og:description" content="Short recipes for Neat Nest. Each one takes a few taps.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/JetBrainsMono-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34"><span>Neat Nest</span></a>
+    <nav class="pages" aria-label="Guide pages"><a href="guide.html">Guide</a><a href="cookbook.html" aria-current="page">Cookbook</a><a href="runbook.html">Runbook</a><a href="faq.html">Questions</a><a href="report.html">Report a bug</a></nav>
+    <a class="key filled get" href="https://play.google.com/store/apps/details?id=com.zanoshky.neatnest&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dneat-nest-2026-11">Get the app</a>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <p class="kicker">Cookbook</p>
+    <h1>Cookbook</h1>
+    <p class="lead">Short recipes for the things people do most. Each one takes a few taps. Words in code style are the names that you see in the app.</p>
+    <article>
+    <h2>Open a JSON file from your Files app</h2>
+    <ol>
+      <li>Open the Files app. Gmail, Drive or Downloads also work.</li>
+      <li>Tap a .json or .txt file.</li>
+      <li>When Android asks which app to use, pick Neat Nest.</li>
+      <li>Tap <code>Always</code>.</li>
+    </ol>
+    <p>Or start in Neat Nest. Tap <code>Open a file</code> on Home and pick the file.</p>
+    <h2>Make a messy JSON easy to read</h2>
+    <ol>
+      <li>Copy the JSON in the other app.</li>
+      <li>On Home, tap <code>Paste</code>.</li>
+      <li>In the Text view, tap <code>Format</code> in the row of tools.</li>
+    </ol>
+    <p><code>Format</code> indents with 2 spaces. To use 4 spaces, open <code>Settings</code>, <code>Text and keys</code>, <code>Indent when formatting</code>. <code>Compact</code> removes the spaces again.</p>
+    <h2>Find the error in a JSON file</h2>
+    <ol>
+      <li>Open the file in the Text view.</li>
+      <li>Read the status at the bottom. It says <code>Line 7, col 12</code> and what is wrong.</li>
+      <li>Tap the status. Neat Nest jumps to that place.</li>
+    </ol>
+    <h2>Find and replace</h2>
+    <ol>
+      <li>Tap the three dots at the top right. This opens <code>More</code>.</li>
+      <li>Tap <code>Find and replace</code>.</li>
+      <li>Type the text. Tap <code>Previous</code> or <code>Next</code> to move. Type a new text in <code>Replace with</code>.</li>
+      <li>Tap <code>Replace</code> for one match or <code>All</code> for every match.</li>
+    </ol>
+    <h2>Filter with JSONPath (Pro)</h2>
+    <ol>
+      <li>Open a valid JSON file. Tap the <code>Tree</code> or <code>Table</code> tab.</li>
+      <li>Type a query in the filter box, for example <code>$..id</code> or <code>items[?(@.price &gt; 10)]</code>.</li>
+      <li>Read how many items match. Tap a match for <code>Show in the tree</code>, <code>Copy value</code> and <code>Copy path</code>.</li>
+      <li>Tap the cross to clear the filter.</li>
+    </ol>
+    <h2>See an array as a table (Pro)</h2>
+    <ol>
+      <li>Open a JSON file with an array of objects.</li>
+      <li>Tap the <code>Table</code> tab.</li>
+      <li>Tap a column header to sort. Tap it again to sort down.</li>
+    </ol>
+    <p>Tap a cell to see all of it and to copy it.</p>
+    <h2>Change one value in the Tree view (Pro)</h2>
+    <ol>
+      <li>Tap the <code>Tree</code> tab.</li>
+      <li>Tap the value, or tap the three dots on its row.</li>
+      <li>Tap <code>Edit value</code>. Type the new value. Tap <code>Save</code>.</li>
+    </ol>
+    <p><code>42</code> is a number. <code>true</code> is a boolean. <code>null</code> is null. Anything else is text.</p>
+    <h2>Compare two JSON files (Pro)</h2>
+    <ol>
+      <li>On Home, tap <code>Compare JSON</code>.</li>
+      <li>Pick the second JSON: <code>Open a file</code>, <code>Paste from the clipboard</code>, another open document, or <code>Empty, I will type or paste</code>.</li>
+      <li>Tap <code>Next</code> to go to each difference. Tap <code>Swap sides</code> to turn the sides around.</li>
+      <li>Tap <code>Exit</code> when you are done.</li>
+    </ol>
+    <p>Key order and formatting are not changes.</p>
+    <h2>Save a copy or share the text</h2>
+    <ol>
+      <li>Tap the three dots at the top right.</li>
+      <li>Tap <code>Save as</code> to write a copy to a place you pick. Or tap <code>Share</code> to send the text to another app.</li>
+    </ol>
+    <h2>Make the text bigger</h2>
+    <ol>
+      <li>Tap the three dots at the top right.</li>
+      <li>Tap <code>Bigger text</code>. Tap it again for more.</li>
+    </ol>
+    <p>Or open <code>Settings</code>, <code>Text and keys</code>, <code>Text size</code> and pick a size from 10 to 20.</p>
+    <h2>Change the look</h2>
+    <ol>
+      <li>Open <code>Settings</code>, then <code>Look</code>.</li>
+      <li>Tap <code>Follow the phone</code>, <code>Light</code>, <code>Dark</code> or <code>Black</code>.</li>
+    </ol>
+    <p>With Pro, <code>Editor themes</code> on the same page has 20 more looks, such as Dracula, One Dark Pro, Nord and Solarized.</p>
+    <h2>Change the language</h2>
+    <ol>
+      <li>Open <code>Settings</code>, then <code>Language</code>.</li>
+      <li>Pick a language. Or pick <code>Follow the phone</code>.</li>
+    </ol>
+    <h2>Put a widget on the home screen</h2>
+    <ol>
+      <li>Open <code>Settings</code>, then <code>Widgets</code>.</li>
+      <li>Tap <code>Quick actions</code> or <code>Recent files</code>.</li>
+    </ol>
+    <p>If your launcher cannot add it from there, touch and hold an empty spot on the home screen. Tap <code>Widgets</code>. Then find Neat Nest.</p>
+    <h2>Close a document you no longer need</h2>
+    <ol>
+      <li>Tap the three dots at the top right.</li>
+      <li>Tap <code>Close this document</code>, the last item, in red.</li>
+    </ol>
+    <p>Your file stays where it is. If you never saved the text to a file, Neat Nest asks first. Closing a document deletes the copy that Neat Nest keeps.</p>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span class="by">Neat Nest by <a href="https://zanoski.com">Marko Zanoski</a></span>
+    <nav aria-label="Footer"><a href="index.html" aria-current="page">User guide</a><a href="changelog.html">What&#39;s new</a><a href="whitepaper.html">White paper</a><a href="report.html">Report a bug</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <div class="looks" role="group" aria-label="Look"><span aria-hidden="true">Look</span><button type="button" data-look="auto" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Follow the phone</button><button type="button" data-look="light" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Light</button><button type="button" data-look="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Dark</button><button type="button" data-look="black" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Black</button></div>
+    <p class="lic">CC BY 4.0 covers the guide text and images. The Neat Nest app is proprietary.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var html = document.documentElement, bs = document.querySelectorAll('.looks button');
+  function show() { var cur = html.dataset.look || 'auto'; bs.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.look === cur)); }); }
+  bs.forEach(function (b) { b.addEventListener('click', function () {
+    var l = b.dataset.look;
+    if (l === 'auto') delete html.dataset.look; else html.dataset.look = l;
+    try { if (l === 'auto') localStorage.removeItem('look'); else localStorage.setItem('look', l); } catch (e) {}
+    show();
+  }); });
+  show();
+})();
+</script>
+</body>
+</html>

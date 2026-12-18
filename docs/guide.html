@@ -20,7 +20,7 @@
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34"><span>Neat Nest</span></a>
-    <nav class="pages" aria-label="Guide pages"><a href="guide.html" aria-current="page">Guide</a><a href="faq.html">Questions</a><a href="report.html">Report a bug</a></nav>
+    <nav class="pages" aria-label="Guide pages"><a href="guide.html" aria-current="page">Guide</a><a href="cookbook.html">Cookbook</a><a href="runbook.html">Runbook</a><a href="faq.html">Questions</a><a href="report.html">Report a bug</a></nav>
     <a class="key filled get" href="https://play.google.com/store/apps/details?id=com.zanoshky.neatnest&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dneat-nest-2026-11">Get the app</a>
   </div>
 </header>
@@ -28,7 +28,7 @@
   <div class="wrap">
     <p class="kicker">Guide</p>
     <h1>How Neat Nest works</h1>
-    <p class="lead">Every screen of Neat Nest 1.1.4, in the order you see them.</p>
+    <p class="lead">Every screen of Neat Nest 1.34, in the order you see them.</p>
     <article>
     <h2 id="home">Home and the bar</h2>
     <p>A bar at the bottom has Home, Recent and Settings. Each item is one tap from the others. To go to the top of the current screen, tap its item in the bar.</p>
@@ -53,7 +53,8 @@
       <dt>Find and replace</dt><dd>It opens the find bar. See the Text view.</dd>
       <dt>Compare with another JSON</dt><dd>It starts Compare. While Compare is on, this item shows Exit compare.</dd>
       <dt>Treat as plain text, or Treat as JSON</dt><dd>It changes a file between the JSON views and plain text.</dd>
-      <dt>Wrap long lines</dt><dd>A tick shows that it is on.</dd>
+      <dt>Wrap long lines</dt><dd>A tick shows that it is on. A line longer than 10,000 characters always wraps, also with Wrap off. Then the status says <code>Lines this long always wrap</code>.</dd>
+      <dt>Line numbers, Bigger text and Smaller text</dt><dd>Bigger text and Smaller text change the text size by 2, from 10 to 24. Line numbers turns the numbers on or off. Settings, Text and keys has the same choices.</dd>
       <dt>Settings</dt><dd>It opens Settings over the editor. Back is at the top.</dd>
       <dt>Close this document</dt><dd>It is the last item, in red. It removes the document from Neat Nest. Your file stays where it is. If you never saved the text to a file, the app asks first.</dd>
     </dl>
@@ -105,7 +106,8 @@
     <p>Neat Nest has two widgets: Quick actions (Open, New, Paste, Compare) and Recent files. To add a widget, use the keys on Home. Or use Settings, then Widgets. Or use the widget list of your home screen. To see the same shortcuts, touch and hold the app icon.</p>
 
     <h2 id="settings">Settings</h2>
-    <p>Settings is the last item in the bar. It is a short list. Each row opens its own page. Back is at the top of each page. Each row shows the current setting, for example the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p>Settings is the last item in the bar. It is a short list. Each row opens its own page. The order is: Look, Language and Text and keys, then Opening files and Widgets, then Pro, More apps, Privacy, Help and feedback, and About. Back is at the top of each page. Each row shows the current setting, for example the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.34:</strong> Every warning and choice opens in a drawer at the bottom of the screen.</p>
     <p><strong>New in 1.32:</strong> Taps and scrolling stay quick in a file with one very long line. A line longer than 10,000 characters now always wraps, even with Wrap off.</p>
     <p><strong>New in 1.31:</strong> Icons and marks stay readable in dark mode on every phone. Phones that force dark mode on apps no longer recolour the app.</p>
     <p><strong>New in 1.30:</strong> More apps is one row. It says Other apps by Zanoshky. It opens the list on its own page, before Privacy.</p>
@@ -118,17 +120,20 @@
     <p><strong>New in 1.14:</strong> Settings is tidier. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
     <dl class="plate">
       <dt>Look</dt><dd>There are four tiles: Follow the phone (Light by day, Dark at night), Default Light, Default Dark and Black (true black for OLED). These four have a contrast of 7:1. Below them is Editor themes. It has 20 popular editor themes, such as Dracula, One Dark Pro, Nord and Solarized. Each theme keeps its own colours. A sample of the editor is also there.</dd>
+      <dt>Language</dt><dd>It shows Follow the phone and a list of languages. Pick one, and words, dates and numbers follow it. The same choice is in the phone's Settings, Apps, Neat Nest, Language. If you pick another language, a document you did not save stays as a draft.</dd>
       <dt>Text and keys</dt><dd>Text size goes from 10 to 20. The default is 14. Indent when formatting: 2 or 4 spaces. Use these switches: Wrap long lines, Line numbers, JSON colours and Bracket and quote keys over the keyboard. Plain text files use a reading font, not mono.</dd>
       <dt>Opening files</dt><dd>It shows which app opens JSON files on this phone now. It also has How to open files.</dd>
       <dt>Widgets</dt><dd>Opens a page with a preview of the Quick actions widget and the Recent files widget. Tap one to add it.</dd>
       <dt>Privacy</dt><dd>It lists the promises on red ban chips. It lists the one permission Neat Nest has, Google Play billing for Pro, and why it has it. It lists the permissions Neat Nest never asks for. It explains what happens to the files you open. It links the privacy policy.</dd>
-      <dt>Pro</dt><dd>This shows what Pro adds. It also has Restore purchase. See Pro below.</dd>
+      <dt>Pro</dt><dd>The row says See what Pro adds. It opens the Pro page with Get Pro and Restore purchase. See Pro below.</dd>
       <dt>More apps</dt><dd>This row says Other apps by Zanoshky. It opens the list of our other apps on its own page.</dd>
       <dt>Help and feedback</dt><dd>This has these items: User guide, Report a bug or ask for a feature, Privacy policy, and the font and icon credits.</dd>
     </dl>
-    <p>About is the last row. It opens a page. The page shows Neat Nest, its version, what it does with your data and the credits.</p>
+    <p>About is the last row. It opens a page. The page shows Neat Nest, its version, what it does with your data and the credits. If you bought Pro, it also shows <code>Pro since</code> and the date of your first payment.</p>
+    <p>Each Settings page has a help row with a question mark. Tap it to read what the page does.</p>
+    <p>When a new version is ready from Google Play, a bar says <code>A new version of Neat Nest is ready</code>. Tap <code>Restart</code> to use it. Your open documents stay open. If a file has changes that are not saved, Neat Nest asks first. It keeps them as drafts.</p>
     <p>Neat Nest follows the font size of Android up to 200% and works with TalkBack.</p>
-    <div class="fig"><figure><img src="img/7-settings-360.jpg" srcset="img/7-settings-360.jpg 360w, img/7-settings.jpg 720w" sizes="(min-width: 1000px) 175px, (min-width: 600px) 30vw, 45vw" width="360" height="800" loading="lazy" alt="The Settings page lists the pages. It also shows Support the developer and the bar."><figcaption>Settings</figcaption></figure><figure><img src="img/8-privacy-360.jpg" srcset="img/8-privacy-360.jpg 360w, img/8-privacy.jpg 720w" sizes="(min-width: 1000px) 175px, (min-width: 600px) 30vw, 45vw" width="360" height="800" loading="lazy" alt="The Privacy page shows the promises on red ban chips. It also shows the permissions Neat Nest never asks for."><figcaption>Privacy</figcaption></figure></div>
+    <div class="fig"><figure><img src="img/7-settings-360.jpg" srcset="img/7-settings-360.jpg 360w, img/7-settings.jpg 720w" sizes="(min-width: 1000px) 175px, (min-width: 600px) 30vw, 45vw" width="360" height="800" loading="lazy" alt="The Settings page lists the pages. It also shows the bar."><figcaption>Settings</figcaption></figure><figure><img src="img/8-privacy-360.jpg" srcset="img/8-privacy-360.jpg 360w, img/8-privacy.jpg 720w" sizes="(min-width: 1000px) 175px, (min-width: 600px) 30vw, 45vw" width="360" height="800" loading="lazy" alt="The Privacy page shows the promises on red ban chips. It also shows the permissions Neat Nest never asks for."><figcaption>Privacy</figcaption></figure></div>
 
     <h2 id="pro">Pro</h2>
     <p>You can open, edit, format and check JSON and text in Neat Nest for free. Pro is one payment. It adds the Tree view, the Table view with the JSONPath filter, Compare and the 20 popular editor themes. Google Play shows the price in your currency. If you bought Neat Nest, you own every one of them. You pay nothing more.</p>

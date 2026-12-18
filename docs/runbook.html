@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Runbook · Neat Nest user guide</title>
+<meta name="description" content="What to do when something goes wrong in Neat Nest: the symptom, the reason and the taps that fix it.">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<script>try{var l=localStorage.getItem('look');if(l==='light'||l==='dark'||l==='black')document.documentElement.dataset.look=l}catch(e){}</script>
+<meta property="og:title" content="Runbook · Neat Nest user guide">
+<meta property="og:description" content="What to do when something goes wrong in Neat Nest: the symptom, the reason and the taps that fix it.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/JetBrainsMono-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34"><span>Neat Nest</span></a>
+    <nav class="pages" aria-label="Guide pages"><a href="guide.html">Guide</a><a href="cookbook.html">Cookbook</a><a href="runbook.html" aria-current="page">Runbook</a><a href="faq.html">Questions</a><a href="report.html">Report a bug</a></nav>
+    <a class="key filled get" href="https://play.google.com/store/apps/details?id=com.zanoshky.neatnest&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dneat-nest-2026-11">Get the app</a>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <p class="kicker">Runbook</p>
+    <h1>Runbook</h1>
+    <p class="lead">When something goes wrong, find the symptom here. Each entry says why it happens and which taps fix it.</p>
+    <article>
+    <h2>Neat Nest is not in the list when I tap a file</h2>
+    <p><strong>Why:</strong> Some apps send the file as an unknown type.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Open Neat Nest. Tap <code>Open a file</code> and pick the file.</li>
+      <li>Or use <code>Share</code> on the file in the other app. Pick Neat Nest.</li>
+    </ol>
+    <h2>Another app opens my JSON files</h2>
+    <p><strong>Why:</strong> Android keeps one app as the default for JSON. Neat Nest can only show which one it is.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Open Neat Nest. Home shows the name of that app. Or open <code>Settings</code>, <code>Opening files</code>.</li>
+      <li>Tap the button that says Open, the app name and info. In the app info, tap <code>Open by default</code>, then <code>Clear defaults</code>.</li>
+      <li>Tap a JSON file again. Pick Neat Nest. Tap <code>Always</code>.</li>
+    </ol>
+    <h2>It says the file is read only here</h2>
+    <p><strong>Why:</strong> The app that gave the file did not allow writes to it.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Tap the three dots, then <code>Save as</code>. Pick a place for the copy.</li>
+      <li>Or close the file. Open it again with <code>Open a file</code>.</li>
+    </ol>
+    <h2>The Tree view says the document is not valid JSON</h2>
+    <p><strong>Why:</strong> The text has an error. The Tree and Table views need valid JSON.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Tap the <code>Text</code> tab.</li>
+      <li>Tap the status at the bottom. It jumps to the first error.</li>
+      <li>Fix it. Common errors: a comma before <code>}</code> or <code>]</code>, single quotes, and comments.</li>
+    </ol>
+    <h2>A big file is read only</h2>
+    <p><strong>Why:</strong> Files over approximately 800 KB open for reading, so the screen stays quick. The status says <code>Large file</code>.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Use the Tree view to change a value (Pro).</li>
+      <li>Or use <code>Format</code>, <code>Sort keys</code> and <code>Replace all</code>, which work on a big file.</li>
+    </ol>
+    <h2>A line wraps and Wrap is off</h2>
+    <p><strong>Why:</strong> A line longer than 10,000 characters always wraps. Otherwise the phone could be slow.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Nothing to fix. The status says <code>Lines this long always wrap</code>.</li>
+    </ol>
+    <h2>Copy says the text is too big for the clipboard</h2>
+    <p><strong>Why:</strong> The Android clipboard holds approximately one megabyte.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Tap the three dots, then <code>Share</code> or <code>Save as</code>.</li>
+    </ol>
+    <h2>A warning says a number may be rounded</h2>
+    <p><strong>Why:</strong> The number is over 9007199254740991 or has more than 17 digits. Other apps may round it. Neat Nest keeps it as written.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Check the app that reads the file next. Nothing is changed in your file.</li>
+    </ol>
+    <h2>My text is gone after I closed a document</h2>
+    <p><strong>Why:</strong> Closing a document that you never saved to a file deletes the copy that Neat Nest keeps. Neat Nest asks first with <code>Close without saving?</code>.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Next time, tap the three dots, then <code>Save as</code> before you close.</li>
+      <li>If you tapped <code>Keep it</code>, the document is still in <code>Open documents</code> on Home.</li>
+    </ol>
+    <h2>A new version is ready, but I have unsaved changes</h2>
+    <p><strong>Why:</strong> Neat Nest keeps unsaved changes as drafts.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Tap <code>Not now</code> if you want to save first.</li>
+      <li>Tap <code>Restart</code> when you are ready. Your open documents are still there.</li>
+    </ol>
+    <h2>Pro is locked and I paid</h2>
+    <p><strong>Why:</strong> Google Play tells Neat Nest what you bought. It can take a short time, or the account is not the one that paid.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Open <code>Settings</code>, then the Pro row (<code>See what Pro adds</code>).</li>
+      <li>Tap <code>Restore purchase</code>. Neat Nest shows what Google Play answered.</li>
+      <li><code>Payment pending</code>: Pro unlocks when Google Play confirms it.</li>
+      <li><code>No Pro on this Google account</code>: sign in to Google Play with the account that paid. Tap <code>Restore purchase</code> again.</li>
+    </ol>
+    <h2>Get Pro does not work</h2>
+    <p><strong>Why:</strong> Neat Nest sells Pro only through Google Play on this phone.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li><code>Google Play is not reachable</code>: check your connection. In countries where Google Play does not work, purchases are not possible.</li>
+      <li><code>Google Play offers no Pro here</code>: sign in to Google Play with an account from a country where Play sells apps.</li>
+      <li><code>Google Play billing is not available on this phone</code>: it needs Google Play signed in with such an account.</li>
+      <li><code>This copy of Neat Nest was not installed from Google Play</code>: get Neat Nest from Google Play to buy Pro. Everything free keeps working.</li>
+    </ol>
+    <h2>I want a refund or I have a question about a payment</h2>
+    <p><strong>Why:</strong> Google Play handles the payment, not Neat Nest.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Ask Google Play about the order.</li>
+      <li>If that does not help, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</li>
+    </ol>
+    <h2>I have Pro on one phone and not on a new phone</h2>
+    <p><strong>Why:</strong> Pro belongs to your Google account. A new phone must ask Google Play again.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Sign in to Google Play with the same account.</li>
+      <li>Open <code>Settings</code>, then the Pro row. Tap <code>Restore purchase</code>.</li>
+    </ol>
+    <h2>I installed Neat Nest before it went free</h2>
+    <p><strong>Why:</strong> You keep every tool on that install and pay nothing more. The Pro page says <code>Included with your copy of Neat Nest</code>.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Open <code>Settings</code> and the Pro row to see it.</li>
+    </ol>
+    <h2>The app shows the wrong language</h2>
+    <p><strong>Why:</strong> The app follows the phone unless you picked a language.</p>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Open <code>Settings</code>, then <code>Language</code>.</li>
+      <li>Pick a language, or <code>Follow the phone</code>.</li>
+    </ol>
+    <h2>I found a bug</h2>
+    <p><strong>Fix:</strong></p>
+    <ol>
+      <li>Open <code>Settings</code>, <code>Help and feedback</code>, <code>Report a bug or ask for a feature</code>. Or open the <a href="report.html">report page</a>.</li>
+      <li>Write the app version, your phone model and the steps.</li>
+    </ol>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span class="by">Neat Nest by <a href="https://zanoski.com">Marko Zanoski</a></span>
+    <nav aria-label="Footer"><a href="index.html" aria-current="page">User guide</a><a href="changelog.html">What&#39;s new</a><a href="whitepaper.html">White paper</a><a href="report.html">Report a bug</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <div class="looks" role="group" aria-label="Look"><span aria-hidden="true">Look</span><button type="button" data-look="auto" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Follow the phone</button><button type="button" data-look="light" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Light</button><button type="button" data-look="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Dark</button><button type="button" data-look="black" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Black</button></div>
+    <p class="lic">CC BY 4.0 covers the guide text and images. The Neat Nest app is proprietary.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var html = document.documentElement, bs = document.querySelectorAll('.looks button');
+  function show() { var cur = html.dataset.look || 'auto'; bs.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.look === cur)); }); }
+  bs.forEach(function (b) { b.addEventListener('click', function () {
+    var l = b.dataset.look;
+    if (l === 'auto') delete html.dataset.look; else html.dataset.look = l;
+    try { if (l === 'auto') localStorage.removeItem('look'); else localStorage.setItem('look', l); } catch (e) {}
+    show();
+  }); });
+  show();
+})();
+</script>
+</body>
+</html>
