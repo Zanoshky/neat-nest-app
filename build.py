@@ -95,7 +95,7 @@ def toc(items):
 
 INDEX = f'''    <p class="kicker">User guide</p>
     <h1>Neat Nest</h1>
-    <p class="lead">Neat Nest is a text editor for Android. It becomes a JSON viewer, formatter and compare tool. It has Text, Tree and Table views, a JSONPath filter and a structural compare. You can open, edit, format and check JSON and text for free. Pro is one payment. Pro adds Tree, Table, Compare and the editor themes. The app has no ads. It works offline. This guide is for Neat Nest 1.23.</p>
+    <p class="lead">Neat Nest is a text editor for Android. It becomes a JSON viewer, formatter and compare tool. It has Text, Tree and Table views, a JSONPath filter and a structural compare. You can open, edit, format and check JSON and text for free. Pro is one payment. Pro adds Tree, Table, Compare and the editor themes. The app has no ads. It works offline. It runs on Android 10 and up. <a href="https://play.google.com/store/apps/details?id=com.zanoshky.neatnest">Get it on Google Play</a>.</p>
     <div class="shots">
       {shot("0-home", "Home: Open a file. The tiles are New JSON, New text, Paste and Compare JSON. The open documents show. The bar has Home, Recent and Settings.", "Home", False)}
       {shot("1-text", "The Text view shows line numbers and JSON colours. The tool row is above. Undo and redo are below.", "Text view", False)}
@@ -309,4 +309,6 @@ for file, title, desc in EXTRA:
             bad += 1; print(file, 'missing', f)
     (ROOT / file).write_text(html)
     print('built', file)
+import subprocess
+subprocess.run([sys.executable, str(HERE / 'seo.py')], check=True)  # search head and sitemap, runs after every build
 sys.exit(1 if bad else 0)
