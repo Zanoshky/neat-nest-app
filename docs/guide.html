@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Guide · Neat Nest user guide</title>
-<meta name="description" content="How to use Neat Nest 1.32: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.">
+<meta name="description" content="How to use Neat Nest 1.35: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.">
 <link rel="canonical" href="https://zanoshky.github.io/neat-nest-app/guide.html">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <script>try{var l=localStorage.getItem('look');if(l==='light'||l==='dark'||l==='black')document.documentElement.dataset.look=l}catch(e){}</script>
 <meta property="og:title" content="Guide · Neat Nest user guide">
-<meta property="og:description" content="How to use Neat Nest 1.32: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.">
+<meta property="og:description" content="How to use Neat Nest 1.35: home and the bar, recent files, how to open and save files, Text, Tree and Table views, JSONPath, Compare, widgets and Settings.">
 <meta property="og:url" content="https://zanoshky.github.io/neat-nest-app/guide.html">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://zanoshky.github.io/neat-nest-app/img/2-tree.jpg">
@@ -32,7 +32,7 @@
   <div class="wrap">
     <p class="kicker">Guide</p>
     <h1>How Neat Nest works</h1>
-    <p class="lead">Every screen of Neat Nest 1.34, in the order you see them.</p>
+    <p class="lead">Every screen of Neat Nest 1.35, in the order you see them.</p>
     <article>
     <h2 id="home">Home and the bar</h2>
     <p>A bar at the bottom has Home, Recent and Settings. Each item is one tap from the others. To go to the top of the current screen, tap its item in the bar.</p>
@@ -57,7 +57,7 @@
       <dt>Find and replace</dt><dd>It opens the find bar. See the Text view.</dd>
       <dt>Compare with another JSON</dt><dd>It starts Compare. While Compare is on, this item shows Exit compare.</dd>
       <dt>Treat as plain text, or Treat as JSON</dt><dd>It changes a file between the JSON views and plain text.</dd>
-      <dt>Wrap long lines</dt><dd>A tick shows that it is on. A line longer than 10,000 characters always wraps, also with Wrap off. Then the status says <code>Lines this long always wrap</code>.</dd>
+      <dt>Wrap long lines</dt><dd>A tick shows that it is on. A line longer than 10,000 characters always wraps, also with Wrap off. Then the status says <code>Lines this long always wrap</code>. A file with a line longer than 30,000 characters is read only in the Text view. See Big files.</dd>
       <dt>Line numbers, Bigger text and Smaller text</dt><dd>Bigger text and Smaller text change the text size by 2, from 10 to 24. Line numbers turns the numbers on or off. Settings, Text and keys has the same choices.</dd>
       <dt>Settings</dt><dd>It opens Settings over the editor. Back is at the top.</dd>
       <dt>Close this document</dt><dd>It is the last item, in red. It removes the document from Neat Nest. Your file stays where it is. If you never saved the text to a file, the app asks first.</dd>
@@ -105,12 +105,14 @@
 
     <h2 id="big">Big files</h2>
     <p>Neat Nest opens files up to 20 MB. For files up to approximately 800 KB, the Text view edits everything. For bigger files, the Text view reads the file. It scrolls smoothly. To move fast, drag the right edge. To change values in a big file, use the Tree view. Or use Format, Sort keys and Replace all.</p>
+    <p>A file with a line longer than 30,000 characters is also read only in the Text view. A JSON file on one line is an example. Tap Format to put it on short lines. Then you can usually edit it.</p>
 
     <h2 id="widgets">Widgets and shortcuts</h2>
     <p>Neat Nest has two widgets: Quick actions (Open, New, Paste, Compare) and Recent files. To add a widget, use the keys on Home. Or use Settings, then Widgets. Or use the widget list of your home screen. To see the same shortcuts, touch and hold the app icon.</p>
 
     <h2 id="settings">Settings</h2>
     <p>Settings is the last item in the bar. It is a short list. Each row opens its own page. The order is: Look, Language and Text and keys, then Opening files and Widgets, then Pro, More apps, Privacy, Help and feedback, and About. Back is at the top of each page. Each row shows the current setting, for example the look or the text size. Widgets and About have pages of their own. Privacy, Help and About are at the end.</p>
+    <p><strong>New in 1.35:</strong> Files with very long lines and big lists of numbers no longer freeze or crash the editor. A very long line opens read only. Tap Format to edit it.</p>
     <p><strong>New in 1.34:</strong> Every warning and choice opens in a drawer at the bottom of the screen.</p>
     <p><strong>New in 1.32:</strong> Taps and scrolling stay quick in a file with one very long line. A line longer than 10,000 characters now always wraps, even with Wrap off.</p>
     <p><strong>New in 1.31:</strong> Icons and marks stay readable in dark mode on every phone. Phones that force dark mode on apps no longer recolour the app.</p>
